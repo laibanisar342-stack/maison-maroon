@@ -471,11 +471,38 @@ a.info-row:hover{transform:translateY(-2px);box-shadow:var(--shadow-sm);border-c
 .admin-btn:hover{background:var(--maroon-800);color:#fff}
 @media(max-width:900px){.nav-actions .auth-btn,.nav-actions .cart-btn{padding:9px 12px;font-size:12.5px}}
 @media(max-width:640px){.nav-inner{flex-wrap:wrap}.nav-actions{flex-wrap:wrap;justify-content:flex-end}.logo-text strong{font-size:18px}.logo-mark{width:40px;height:40px;font-size:18px}}
+
+/* ---------- RESPONSIVE HEADER FIX (audited at 1440/1280/1024/768/390/360) ---------- */
+.checkout-grid>*,.admin-grid>*,.admin-grid2>*,.builder-grid>*,.contact-grid>*,.cat-gallery>*,.gallery>*,.pricing>*,.steps>*,.footer-grid>*{min-width:0}
+.field input,.field select,.field textarea{min-width:0}
+section[id],.cat-section[id]{scroll-margin-top:96px}
+@media(max-width:640px){section[id],.cat-section[id]{scroll-margin-top:196px}}
+body.cart-open .wa-float{display:none}
+@media(max-width:1400px){
+  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--beige-50);flex-direction:column;align-items:stretch;padding:16px 20px;gap:4px;border-bottom:1px solid var(--beige-300);box-shadow:0 18px 40px rgba(61,14,20,.14);z-index:99}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:11px 6px}
+  .hamburger{display:block;flex-shrink:0}
+  .nav-inner{flex-wrap:wrap;gap:12px}
+  .nav-actions{flex-shrink:1;min-width:0;flex-wrap:wrap;margin-left:auto}
+}
+@media(max-width:640px){
+  .nav-inner{padding:12px 14px;gap:10px}
+  .logo{flex:1 1 auto;min-width:0}
+  .nav-actions{order:3;flex:0 0 100%;display:grid;grid-template-columns:1fr 1fr;margin-left:0}
+  .nav-actions .auth-btn,.nav-actions .cart-btn{width:100%;justify-content:center;padding:11px 8px;font-size:13px}
+  .toast{max-width:calc(100vw - 28px);text-align:center}
+  .track-row input{min-width:0}
+  .co-total b{font-size:23px}
+  .form-card{padding:22px 18px}
+  .summary-card{padding:22px 18px}
+  .cart-item img{width:58px;height:68px}
+}
 </style>
 </head>
 <body>
 
-<div class="topbar">✦ &nbsp;<b>Royal Social Media Atelier</b> &nbsp;·&nbsp; <span>Jewelry · Clothing · Shoes · Food & Restaurants</span> &nbsp;·&nbsp; 💬 <a href="https://wa.me/923415191770?text=Hello%20Maison%20Maroon%21%20I%20want%20to%20order%20a%20marketing%20post.%20Please%20share%20details." target="_blank" rel="noopener">WhatsApp 0341 5191770</a> &nbsp;·&nbsp; ✉️ <a href="mailto:designdrop28@gmail.com">designdrop28@gmail.com</a> &nbsp;✦</div>
+<div class="topbar">✦ &nbsp;<b>Royal Social Media Atelier</b> &nbsp;·&nbsp; <span>Jewelry · Clothing · Shoes · Food & Restaurants</span> &nbsp;·&nbsp; 💬 <a href="https://wa.me/923415191770?text=Hello%20Maison%20Maroon%21%20I%20want%20to%20order%20a%20marketing%20post.%20Please%20share%20details." target="_blank" rel="noopener">WhatsApp 0341 5191770</a> &nbsp;·&nbsp; ✉️ <a href="/cdn-cgi/l/email-protection#a8cccddbc1cfc6ccdac7d89a90e8cfc5c9c1c486cbc7c5"><span class="__cf_email__" data-cfemail="f094958399979e94829f80c2c8b0979d91999cde939f9d">[email&#160;protected]</span></a> &nbsp;✦</div>
 
 <nav>
   <div class="nav-inner">
@@ -516,7 +543,7 @@ a.info-row:hover{transform:translateY(-2px);box-shadow:var(--shadow-sm);border-c
         <a href="#jewelry" class="btn btn-gold">🛒 Shop by Category</a>
         <a href="https://wa.me/923415191770?text=Hello%20Maison%20Maroon%21%20I%20saw%20your%20website%20and%20I%20want%20to%20order%20a%20marketing%20post%20for%20my%20brand." target="_blank" rel="noopener" class="btn btn-whatsapp">💬 WhatsApp 0341 5191770</a>
               </div>
-      <p style="margin-top:14px;font-size:14px;color:var(--muted)">✉️ Email us anytime: <a href="mailto:designdrop28@gmail.com" style="color:var(--maroon-800);font-weight:700">designdrop28@gmail.com</a> · Fastest reply on WhatsApp</p>
+      <p style="margin-top:14px;font-size:14px;color:var(--muted)">✉️ Email us anytime: <a href="/cdn-cgi/l/email-protection#e185849288868f85938e91d3d9a1868c80888dcf828e8c" style="color:var(--maroon-800);font-weight:700"><span class="__cf_email__" data-cfemail="99fdfceaf0fef7fdebf6e9aba1d9fef4f8f0f5b7faf6f4">[email&#160;protected]</span></a> · Fastest reply on WhatsApp</p>
       <div class="hero-proof">
         <div class="proof"><strong>250+</strong><span>Brands Served</span></div>
         <div class="proof"><strong>1,200+</strong><span>Posts Created</span></div>
@@ -718,7 +745,7 @@ a.info-row:hover{transform:translateY(-2px);box-shadow:var(--shadow-sm);border-c
           <button type="submit" class="btn btn-whatsapp" style="width:100%;padding:16px">🛒 Add Custom Jewelry Post to Cart — <span id="btnEst">Rs. 1,499</span></button>
           <button type="button" class="btn btn-email" style="width:100%;padding:14px" onclick="jewelryEmail()">📨 Send Custom Requirement Directly to Shop (Website Form)</button>
         </div>
-        <p style="text-align:center;font-size:13px;color:var(--muted);margin-top:10px">Add it to cart, then checkout below — your order is sent <b>directly to the shop email designdrop28@gmail.com</b>. No advance needed · We share a draft first · Pay after approval</p>
+        <p style="text-align:center;font-size:13px;color:var(--muted);margin-top:10px">Add it to cart, then checkout below — your order is sent <b>directly to the shop email <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="a0c4c5d3c9c7cec4d2cfd09298e0c7cdc1c9cc8ec3cfcd">[email&#160;protected]</a></b>. No advance needed · We share a draft first · Pay after approval</p>
       </form>
 
       <!-- LIVE PREVIEW -->
@@ -806,7 +833,7 @@ a.info-row:hover{transform:translateY(-2px);box-shadow:var(--shadow-sm);border-c
 </section>
 
 <!-- ADMIN DASHBOARD (Admin-only) -->
-<section class="section" id="admin" style="background:var(--beige-100)">
+<section class="section" id="admin" style="display:none;background:var(--beige-100)">
   <div class="wrap">
     <div class="section-head reveal">
       <span class="kicker">⚙️ Admin Dashboard</span>
@@ -881,12 +908,13 @@ a.info-row:hover{transform:translateY(-2px);box-shadow:var(--shadow-sm);border-c
 </section>
 
 <!-- CHECKOUT / COMPLETE SHOPPING -->
-<section class="section" id="checkout" style="background:linear-gradient(180deg,var(--beige-200),var(--beige-100))">
+<section class="section" id="checkout" style="display:none;background:linear-gradient(180deg,var(--beige-200),var(--beige-100))">
   <div class="wrap">
     <div class="section-head reveal">
       <span class="kicker">🛒 Complete Shopping Checkout</span>
       <h2>Place your <em>order</em></h2>
       <p>Add posts &amp; packages to your cart anywhere on this page, then checkout here. Your order is sent <b>directly to the shop owner</b> the moment you place it — no app-switching needed.</p>
+      <button type="button" class="btn btn-outline btn-sm" style="margin-top:10px" onclick="document.getElementById('checkout').style.display='none'; document.getElementById('shop').scrollIntoView({behavior:'smooth'})">✕ Close Checkout</button>
     </div>
     <div class="checkout-grid">
       <form class="form-card reveal" id="checkoutForm">
@@ -923,7 +951,7 @@ a.info-row:hover{transform:translateY(-2px);box-shadow:var(--shadow-sm);border-c
         <p class="gate-note" id="loginGateNote">🔒 You must <b>login or register</b> before placing an order.</p>
         <button type="submit" class="btn btn-maroon" id="placeOrderBtn" style="width:100%;padding:17px;font-size:15px">🛒 Place Order — Send Directly to Shop</button>
         <button type="button" class="btn btn-outline" style="width:100%;margin-top:10px" onclick="copyCartSummary()">📋 Copy My Order Summary</button>
-        <p style="text-align:center;font-size:13px;color:var(--muted);margin-top:11px">🔒 Your order goes straight to the shop owner's email (designdrop28@gmail.com).<br>We reply on your phone/WhatsApp to confirm — <b>pay only after you approve the draft</b>.</p>
+        <p style="text-align:center;font-size:13px;color:var(--muted);margin-top:11px">🔒 Your order goes straight to the shop owner's email (<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="5e3a3b2d3739303a2c312e6c661e39333f3732703d3133">[email&#160;protected]</a>).<br>We reply on your phone/WhatsApp to confirm — <b>pay only after you approve the draft</b>.</p>
       </form>
 
       <div class="summary-card reveal">
@@ -962,10 +990,10 @@ a.info-row:hover{transform:translateY(-2px);box-shadow:var(--shadow-sm);border-c
     </div>
     <div class="reveal" style="display:grid;gap:13px">
       <a class="info-row" href="https://wa.me/923415191770?text=Hello%20Maison%20Maroon%21%20I%20have%20a%20question%20about%20ordering%20a%20post." target="_blank" rel="noopener"><div class="ic">💬</div><div><b>WhatsApp — 0341 5191770</b><small>Tap to chat · Fastest reply</small></div></a>
-      <a class="info-row" href="mailto:designdrop28@gmail.com?subject=Question%20—%20Maison%20Maroon"><div class="ic">✉️</div><div><b>Email — designdrop28@gmail.com</b><small>Tap to email us</small></div></a>
+      <a class="info-row" href="/cdn-cgi/l/email-protection#d1b5b4a2b8b6bfb5a3bea1e3e991b6bcb0b8bdffb2bebceea2a4b3bbb4b2a5ec80a4b4a2a5b8bebff4e3e1335145f4e3e19cb0b8a2bebff4e3e19cb0a3bebebf"><div class="ic">✉️</div><div><b>Email — <span class="__cf_email__" data-cfemail="cda9a8bea4aaa3a9bfa2bdfff58daaa0aca4a1e3aea2a0">[email&#160;protected]</span></b><small>Tap to email us</small></div></a>
       <div class="contact-quick" style="justify-content:center">
         <a class="btn btn-whatsapp btn-sm" href="https://wa.me/923415191770?text=Hello%20Maison%20Maroon%21%20I%20have%20a%20question%20about%20ordering%20a%20post." target="_blank" rel="noopener">💬 Chat on WhatsApp</a>
-        <a class="btn btn-email btn-sm" href="mailto:designdrop28@gmail.com?subject=Question%20—%20Maison%20Maroon">✉️ Email Us</a>
+        <a class="btn btn-email btn-sm" href="/cdn-cgi/l/email-protection#375352445e505953455847050f77505a565e5b1954585a084442555d5254430a66425244435e5859120507d5b7a31205077a565e4458591205077a5645585859">✉️ Email Us</a>
         <button type="button" class="btn btn-outline btn-sm" onclick="shareSite()">🔗 Share This Website</button>
       </div>
     </div>
@@ -981,7 +1009,7 @@ a.info-row:hover{transform:translateY(-2px);box-shadow:var(--shadow-sm);border-c
       </div>
       <div><h4>Categories</h4><a href="#jewelry">💎 Jewelry Posts</a><a href="#clothing">👗 Clothing Posts</a><a href="#shoes">👟 Shoes Posts</a><a href="#food">🍰 Food Posts</a></div>
       <div><h4>Agency</h4><a href="#shop">Shop Categories</a><a href="#custom-jewelry">Custom Jewelry Order</a><a href="#pricing">Pricing</a><a href="#order">Contact</a></div>
-      <div><h4>Get Started</h4><a href="#custom-jewelry">✦ Order Custom Post</a><a href="https://wa.me/923415191770?text=Hello%20Maison%20Maroon%21%20I%20want%20to%20order%20a%20marketing%20post." target="_blank" rel="noopener">💬 WhatsApp — 0341 5191770</a><a href="mailto:designdrop28@gmail.com">✉️ designdrop28@gmail.com</a><a href="#pricing">Royal Pack</a><a href="#top">Back to Top ↑</a></div>
+      <div><h4>Get Started</h4><a href="#custom-jewelry">✦ Order Custom Post</a><a href="https://wa.me/923415191770?text=Hello%20Maison%20Maroon%21%20I%20want%20to%20order%20a%20marketing%20post." target="_blank" rel="noopener">💬 WhatsApp — 0341 5191770</a><a href="/cdn-cgi/l/email-protection#046061776d636a60766b74363c446369656d682a676b69">✉️ <span class="__cf_email__" data-cfemail="9ffbfaecf6f8f1fbedf0efada7dff8f2fef6f3b1fcf0f2">[email&#160;protected]</span></a><a href="#pricing">Royal Pack</a><a href="#top">Back to Top ↑</a></div>
     </div>
     <div class="footer-bottom"><span>© 2026 Maison Maroon Marketing Agency. All rights reserved.</span><span>Made with ✦ in maroon & beige</span></div>
   </div>
@@ -1059,7 +1087,7 @@ a.info-row:hover{transform:translateY(-2px);box-shadow:var(--shadow-sm);border-c
     <div id="profileView" style="display:none;text-align:center">
       <div class="check" style="margin-bottom:12px">👤</div>
       <div id="profileInfo" style="background:var(--beige-100);border-radius:14px;padding:16px;margin-bottom:16px;font-size:14.5px;line-height:1.7;text-align:left"></div>
-      <button class="btn btn-maroon" id="profileAdminBtn" style="width:100%;display:none;margin-bottom:10px" onclick="closeAuth();document.getElementById('admin').scrollIntoView({behavior:'smooth'})">⚙️ Open Admin Dashboard</button>
+      <button class="btn btn-maroon" id="profileAdminBtn" style="width:100%;display:none;margin-bottom:10px" onclick="closeAuth();openAdminSection()">⚙️ Open Admin Dashboard</button>
       <a class="btn btn-outline" style="width:100%;margin-bottom:10px" href="#checkout" onclick="closeAuth()">🛒 Go to Checkout</a>
       <button class="btn btn-email" style="width:100%" onclick="logoutUser()">🚪 Logout</button>
     </div>
@@ -1074,7 +1102,7 @@ a.info-row:hover{transform:translateY(-2px);box-shadow:var(--shadow-sm);border-c
 
 <div class="toast" id="toast">✦ Order sent successfully!</div>
 
-<script>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
 const WA_NUMBER = '923415191770';
 const CONTACT_EMAIL = 'designdrop28@gmail.com';
 function waLink(text){ return 'https://wa.me/'+WA_NUMBER+'?text='+encodeURIComponent(text); }
@@ -1436,8 +1464,8 @@ function renderCart(){
   const b = document.getElementById('coDeliveryFee'); if(b) b.textContent = fmt(fee);
   const c = document.getElementById('coTotal'); if(c) c.textContent = fmt(sub + fee);
 }
-function openCart(){ document.getElementById('cartDrawer').classList.add('open'); document.getElementById('cartOverlay').classList.add('show'); renderCart(); }
-function closeCart(){ document.getElementById('cartDrawer').classList.remove('open'); document.getElementById('cartOverlay').classList.remove('show'); }
+function openCart(){ document.getElementById('cartDrawer').classList.add('open'); document.getElementById('cartOverlay').classList.add('show'); document.body.classList.add('cart-open'); renderCart(); }
+function closeCart(){ document.getElementById('cartDrawer').classList.remove('open'); document.getElementById('cartOverlay').classList.remove('show'); document.body.classList.remove('cart-open'); }
 
 function cartItemsText(){
   return cart.map((i,n) => (n+1)+'. '+i.title+' ('+i.cat+') x'+i.qty+' — '+fmt(i.price*i.qty)+(i.meta ? '\n   '+i.meta.replace(/\n/g,'\n   ') : '')).join('\n');
@@ -1699,9 +1727,9 @@ function afterLogin(u, token){
   showToast('👋 Welcome, ' + u.name.split(' ')[0] + '!' + (u.role === 'admin' ? ' You are logged in as Admin ⚙️' : ''));
   if(pendingCheckout){
     pendingCheckout = false;
-    setTimeout(()=>{ document.getElementById('checkout').scrollIntoView({behavior:'smooth'}); }, 250);
+    setTimeout(()=>{ openCheckoutSection(); }, 250);
   } else if(u.role === 'admin'){
-    setTimeout(()=>{ document.getElementById('admin').scrollIntoView({behavior:'smooth'}); }, 250);
+    setTimeout(()=>{ openAdminSection(); }, 250);
   }
 }
 function logoutUser(){
@@ -1710,7 +1738,29 @@ function logoutUser(){
   closeAuth();
   showToast('🚪 Logged out. See you soon!');
 }
+function openCheckoutSection(){
+  const sec = document.getElementById('checkout');
+  if(!sec) return;
+  sec.style.display = '';
+  sec.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
+  renderCart();
+  setTimeout(()=>{ sec.scrollIntoView({behavior:'smooth'}); }, 60);
+}
+function openAdminSection(){
+  const sec = document.getElementById('admin');
+  if(!sec) return;
+  sec.style.display = '';
+  sec.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
+  setTimeout(()=>{ sec.scrollIntoView({behavior:'smooth'}); }, 60);
+}
+document.querySelectorAll('a[href="#checkout"]').forEach(a => {
+  a.addEventListener('click', function(ev){ ev.preventDefault(); proceedCheckout(); });
+});
 function proceedCheckout(){
+  if(!cart.length){
+    showToast('🛒 Your cart is empty — add a post or package first, then checkout');
+    return;
+  }
   if(!currentUser()){
     pendingCheckout = true;
     closeCart();
@@ -1719,10 +1769,10 @@ function proceedCheckout(){
     return;
   }
   closeCart();
-  document.getElementById('checkout').scrollIntoView({behavior:'smooth'});
+  openCheckoutSection();
 }
 function adminBtnClick(){
-  if(isAdmin()){ document.getElementById('admin').scrollIntoView({behavior:'smooth'}); }
+  if(isAdmin()){ openAdminSection(); }
   else openAuth('admin');
 }
 function updateAuthUI(){
@@ -1734,9 +1784,11 @@ function updateAuthUI(){
   document.querySelectorAll('.admin-only').forEach(el => { el.style.display = isAdmin() ? '' : 'none'; });
   const locked = document.getElementById('adminLocked');
   const dash = document.getElementById('adminDashboard');
+  const adminSec = document.getElementById('admin');
+  if(adminSec) adminSec.style.display = isAdmin() ? '' : 'none';
   if(locked && dash){
     if(isAdmin()){ locked.style.display = 'none'; dash.style.display = ''; renderAdmin(); }
-    else { locked.style.display = ''; dash.style.display = 'none'; }
+    else { locked.style.display = 'none'; dash.style.display = 'none'; }
   }
   const note = document.getElementById('loginGateNote');
   if(note){
@@ -2057,5 +2109,6 @@ function readFileDataURL(file){
 })();
 
 </script>
-</body>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a70eec4eed1cc972',t:'MTc5ODQ0MzY5MQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a70eec4eed1cc972',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
