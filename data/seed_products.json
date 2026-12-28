@@ -1,0 +1,130 @@
+[
+  {
+    "cat": "jewelry",
+    "img": "images/jewelry-1.jpg",
+    "title": "Diamond Earrings on Silk Ribbon",
+    "desc": "Four earring styles on flowing grey silk — luxury flat-lay for bridal & festive collections.",
+    "price_num": 1499,
+    "price": "Rs. 1,499"
+  },
+  {
+    "cat": "jewelry",
+    "img": "images/jewelry-2.jpg",
+    "title": "Silver Necklaces on River Stones",
+    "desc": "Five pendants on smooth stones — minimal, nature-inspired styling for everyday silver.",
+    "price_num": 1499,
+    "price": "Rs. 1,499"
+  },
+  {
+    "cat": "jewelry",
+    "img": "images/jewelry-3.jpg",
+    "title": "Emerald & Pearl on Aged Wood",
+    "desc": "Deep green teardrop + pearl drop on rustic wood — moody, premium & earthy.",
+    "price_num": 1699,
+    "price": "Rs. 1,699"
+  },
+  {
+    "cat": "jewelry",
+    "img": "images/jewelry-4.jpg",
+    "title": "Pearl Pendant on Shell",
+    "desc": "Gold chain with mother-of-pearl on stacked shells & a white flower — soft bridal elegance.",
+    "price_num": 1499,
+    "price": "Rs. 1,499"
+  },
+  {
+    "cat": "clothing",
+    "img": "images/clothing-1.jpg",
+    "title": "Beige Mandarin Shirt",
+    "desc": "Cream shirt on a wooden hanger against warm terracotta — clean menswear / unisex hero shot.",
+    "price_num": 999,
+    "price": "Rs. 999"
+  },
+  {
+    "cat": "clothing",
+    "img": "images/clothing-2.jpg",
+    "title": "Floral Summer Dress + Bag",
+    "desc": "White floral dress with puff sleeves, sage bag & roses — sweet, feminine & boutique.",
+    "price_num": 1199,
+    "price": "Rs. 1,199"
+  },
+  {
+    "cat": "clothing",
+    "img": "images/clothing-3.jpg",
+    "title": "White Co-ord Set + Handbag",
+    "desc": "Sleeveless blouse & pleated skirt with a structured bag — bright, airy & premium.",
+    "price_num": 1199,
+    "price": "Rs. 1,199"
+  },
+  {
+    "cat": "clothing",
+    "img": "images/clothing-4.jpg",
+    "title": "Beige Maxi Dress on Mannequin",
+    "desc": "Floor-length dress against a deep green wall with plants — editorial & elegant.",
+    "price_num": 1299,
+    "price": "Rs. 1,299"
+  },
+  {
+    "cat": "shoes",
+    "img": "images/shoes-1.jpg",
+    "title": "Tan Sneakers on Rock",
+    "desc": "Floating sneakers balanced on a rock — bold launch shot for streetwear drops.",
+    "price_num": 999,
+    "price": "Rs. 999"
+  },
+  {
+    "cat": "shoes",
+    "img": "images/shoes-2.jpg",
+    "title": "Brown Suede Boots on Wood",
+    "desc": "Rugged lace-up boots stacked on timber — heritage, outdoor & winter campaign.",
+    "price_num": 1099,
+    "price": "Rs. 1,099"
+  },
+  {
+    "cat": "shoes",
+    "img": "images/shoes-3.jpg",
+    "title": "Two-Tone Chelsea Boot",
+    "desc": "Cream & sage boot on a beige pedestal with soft shadows — minimal studio product shot.",
+    "price_num": 999,
+    "price": "Rs. 999"
+  },
+  {
+    "cat": "food",
+    "img": "images/food-1.jpg",
+    "title": "Green Chili Garlic Jar — Floating",
+    "desc": "Jar floating with chilies & garlic — playful, fresh & perfect for sauce brands.",
+    "price_num": 899,
+    "price": "Rs. 899"
+  },
+  {
+    "cat": "food",
+    "img": "images/food-2.jpg",
+    "title": "Red Velvet Cupcake — Paper Reveal",
+    "desc": "Hand through torn maroon paper holding a cupcake — bold, fun & highly shareable.",
+    "price_num": 899,
+    "price": "Rs. 899"
+  },
+  {
+    "cat": "food",
+    "img": "images/food-3.jpg",
+    "title": "Cherry Cake on Red Silk",
+    "desc": "White frosted cake with cherries on deep red silk — royal, festive & indulgent.",
+    "price_num": 999,
+    "price": "Rs. 999"
+  },
+  {
+    "cat": "food",
+    "img": "images/food-4.jpg",
+    "title": "Festive Chili Garlic — Grinch Hands",
+    "desc": "Green furry hands holding a jar on bright green — Christmas / festive special edition.",
+    "price_num": 999,
+    "price": "Rs. 999"
+  },
+  {
+    "cat": "food",
+    "img": "images/food-5.jpg",
+    "title": "Pistachio & Raspberry Chocolate Bars",
+    "desc": "Split bars showing green & berry fillings on pink/green — vibrant product hero shot.",
+    "price_num": 999,
+    "price": "Rs. 999"
+  }
+]
